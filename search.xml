@@ -3,7 +3,7 @@
   <entry>
     <title>Tarjan 全家桶</title>
     <url>/2026/12/27/Tarjan-%E5%85%A8%E5%AE%B6%E6%A1%B6/</url>
-    <content><![CDATA[<h1 id="Tarjan-全家桶"><a href="#Tarjan-全家桶" class="headerlink" title="Tarjan 全家桶"></a>Tarjan 全家桶</h1><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>如果要严谨学习，请到其他地方，本文侧重于实现细节，同时帮助复习与记忆板子。</p>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>如果要严谨学习，请到其他地方，本文侧重于实现细节，同时帮助复习与记忆板子。</p>
 <p>推荐：<a href="https://www.luogu.com.cn/article/dh3sf53l">【图论】Tarjan 入门 - 洛谷专栏</a></p>
 <h2 id="缩点"><a href="#缩点" class="headerlink" title="缩点"></a>缩点</h2><p>细节的地方不多，这是最板的 Tarjan 了，只是要注意 14 行的 <code>if(vis[v])</code>、19 行的 <code>vis[st[tp]] = 0</code>……</p>
 <p>主要注意的就是 <code>vis</code> 基本就没什么大的问题了。常常附带一个拓扑序优化 DAG 上 DP。</p>
