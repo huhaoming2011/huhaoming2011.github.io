@@ -5719,6 +5719,57 @@ figure.highlight pre .javascript .function {
   margin: 0 0 0.8em;
   padding: 6px 0 16px;
 }
+.katex-display {
+  overflow: auto hidden;
+  padding: 5px;
+}
+.katex-display .katex-show {
+  display: block;
+}
+.katex {
+  display: none;
+}
+.katex.katex-show {
+  display: inline;
+}
+mjx-container {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 4px;
+  max-width: 100%;
+}
+mjx-container[display] {
+  display: block !important;
+  min-width: auto !important;
+}
+mjx-container:not([display]) {
+  display: inline !important;
+  white-space: nowrap;
+}
+#article-container :is(p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6):has(mjx-container:not([display])) {
+  overflow-x: auto;
+}
+#article-container li:has(mjx-container:not([display])) {
+  overflow-x: auto;
+  list-style-position: inside;
+}
+
+  @supports not selector(:has(a)) {
+    mjx-container:not([display]) {
+      display: inline-grid !important;
+      white-space: normal;
+    }
+  }
+mjx-assistive-mml {
+  right: 0;
+  bottom: 0;
+}
 .snackbar-container.snackbar-css {
   border-radius: 5px;
   opacity: 0.85 !important;
