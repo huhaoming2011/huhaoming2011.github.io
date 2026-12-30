@@ -37,9 +37,9 @@
       </tags>
   </entry>
   <entry>
-    <title></title>
+    <title>笛卡尔树 乱学笔记</title>
     <url>/2026/12/30/%E7%AC%9B%E5%8D%A1%E5%B0%94%E6%A0%91%20%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<h1 id="笛卡尔树-学习笔记"><a href="#笛卡尔树-学习笔记" class="headerlink" title="笛卡尔树 学习笔记"></a>笛卡尔树 学习笔记</h1><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p><del>笛卡尔树是一棵树。</del></p>
+    <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p><del>笛卡尔树是一棵树。</del></p>
 <p>没啥用？几乎就只有给平衡树 $\mathcal{O}(n)$ 建树有点用了吧。</p>
 <h2 id="定义"><a href="#定义" class="headerlink" title="定义"></a>定义</h2><p>笛卡尔树是一种二叉树，每一个节点由一个键值二元组 $(k,w)$ 构成．要求 $k$ 满足二叉搜索树（BST）的性质，而 $w$ 满足堆的性质．如果笛卡尔树的 $k,w$ 键值确定，且 $w$ 互不相同，$k$ 也互不相同，那么这棵笛卡尔树的结构是唯一的（来自 <a href="https://oi-wiki.org/ds/cartesian-tree/">笛卡尔树 - OI Wiki</a>）</p>
 <p>说人话就是一棵二叉树，每个节点两个值，一个值满足堆的性质（任意父亲比儿子大&#x2F;小），另一个值满足二叉搜索树（BST）的性质（左儿子 $&lt;$ 当前节点 $&lt;$ 右儿子，要不要带 $&#x3D;$ 看情况）。</p>
@@ -78,5 +78,13 @@
 <p><a href="https://oi-wiki.org/ds/cartesian-tree/">笛卡尔树 - OI Wiki</a></p>
 <p><a href="https://www.luogu.com.cn/article/z4lxzqoz">详解笛卡尔树 - 洛谷专栏</a></p>
 ]]></content>
+      <categories>
+        <category>算法</category>
+      </categories>
+      <tags>
+        <tag>随笔</tag>
+        <tag>模板</tag>
+        <tag>DS</tag>
+      </tags>
   </entry>
 </search>
